@@ -1,0 +1,6 @@
+.repo-head{display:flex;align-items:center;justify-content:space-between;padding:17px 20px 9px;border-top:1px solid var(--line)}
+.panel-action{padding:13px 20px;border-top:1px solid #ffffff0c;font-size:11px}
+.toggle{width:31px;height:18px;padding:2px;border:1px solid #394255;border-radius:12px;background:#202838;cursor:pointer;margin-left:auto}
+.toggle i{display:block;width:12px;height:12px;border-radius:50%;background:#79859a;transition:transform .16s ease}
+.toggle.on{border-color:#a2d94f;background:#5f832e}
+.toggle.on i{background:#dcffac;transform:translateX(12px)}
